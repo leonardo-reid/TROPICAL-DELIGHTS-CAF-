@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ | Tropical Delights Café</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <style>
+    .faq-category-btn {
+      border: 2px solid var(--teal);
+      color: var(--teal);
+      background: transparent;
+      border-radius: 50px;
+      padding: 0.5rem 1.4rem;
+      font-weight: 700;
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .faq-category-btn.active,
+    .faq-category-btn:hover {
+      background: var(--teal);
+      color: #fff;
+    }
+    .accordion-item {
+      border: none;
+      border-radius: var(--radius) !important;
+      margin-bottom: 0.75rem;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .accordion-button {
+      border-radius: var(--radius) !important;
+      font-size: 0.95rem;
+    }
+    .accordion-button:focus { box-shadow: none; }
+    .accordion-body {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: #555;
+    }
+    .search-faq { position: relative; }
+    .search-faq input { padding-left: 3rem; border-radius: 50px !important; }
+    .search-faq i { position: absolute; left: 1.1rem; top: 50%; transform: translateY(-50%); color: var(--teal); font-size: 1rem; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/Logo_with_transparent_background.png" alt="Tropical Delights Café Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="specials.html">Specials</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservations.html">Reserve</a></li>
+          <li class="nav-item"><a class="nav-link" href="team.html">Our Team</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-content">
+      <h1>FAQ</h1>
+      <p>Answers to your most common questions</p>
+      <nav aria-label="breadcrumb" class="mt-2">
+        <ol class="breadcrumb justify-content-center">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">FAQ</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section-pad bg-cream">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+
+          <!-- Search Bar -->
+          <div class="search-faq mb-4 fade-up">
+            <i class="bi bi-search"></i>
+            <input type="text" class="form-control" id="faqSearch" placeholder="Search frequently asked questions…">
+          </div>
+
+          <!-- Category Filters -->
+          <div class="d-flex flex-wrap gap-2 mb-5 fade-up">
+            <button class="faq-category-btn active" data-cat="all">All</button>
+            <button class="faq-category-btn" data-cat="general">General</button>
+            <button class="faq-category-btn" data-cat="menu">Menu</button>
+            <button class="faq-category-btn" data-cat="reservations">Reservations</button>
+            <button class="faq-category-btn" data-cat="specials">Specials</button>
+            <button class="faq-category-btn" data-cat="dietary">Dietary</button>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="accordion" id="faqAccordion">
+
+            <!-- General -->
+            <div class="accordion-item faq-item fade-up" data-cat="general">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Where is Tropical Delights Café located?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We are located at <strong>123 Island Way, Kingston, Jamaica</strong>. We're easy to find — look for our bright teal signage and the tropical palm décor at the entrance! Free parking is available nearby.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-1" data-cat="general">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> What are your opening hours?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  <strong>Monday – Friday:</strong> 8:00 AM – 10:00 PM<br>
+                  <strong>Saturday:</strong> 9:00 AM – 11:00 PM<br>
+                  <strong>Sunday:</strong> 9:00 AM – 10:00 PM<br><br>
+                  We may have extended hours during public holidays and special events. Follow us on social media for updates.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-2" data-cat="general">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Do you offer takeaway or delivery?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes! We offer both dine-in and takeaway options. Delivery is available through select third-party platforms in the Kingston area. Please contact us directly or check our social media pages for the most current delivery partners.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up" data-cat="general">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Is Wi-Fi available at the café?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, complimentary Wi-Fi is available for all dine-in guests. Ask your server for the current password when you arrive.
+                </div>
+              </div>
+            </div>
+
+            <!-- Menu -->
+            <div class="accordion-item faq-item fade-up delay-1" data-cat="menu">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> What type of food and drinks do you serve?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We serve a wide range of Caribbean-inspired dishes and drinks. Our menu includes signature mocktails (Tropical Sunrise, Citrus Delight, Tropical Punch, Mango Tango), healthy bowls, sides like Plantain Crisps and Island Fries, pastries, and indulgent desserts like our Coconut Rum Cake and Mango Cheesecake Slice. View our full menu <a href="menu.html" class="text-orange fw-bold">here</a>.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-2" data-cat="menu">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Do you serve alcoholic beverages?
+                </button>
+              </h2>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  At this time, we specialise in premium non-alcoholic beverages — our signature mocktails are crafted to be just as complex and satisfying as a cocktail, without the alcohol. We do use rum extract in some desserts like our famous Coconut Rum Cake.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up" data-cat="menu">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Are your ingredients locally sourced?
+                </button>
+              </h2>
+              <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We prioritise using fresh, locally sourced produce wherever possible. We work closely with Jamaican farmers and suppliers to bring you the freshest tropical fruits, vegetables and spices. Supporting local is part of our mission.
+                </div>
+              </div>
+            </div>
+
+            <!-- Reservations -->
+            <div class="accordion-item faq-item fade-up delay-1" data-cat="reservations">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> How do I make a reservation?
+                </button>
+              </h2>
+              <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  You can book a table directly through our <a href="reservations.html" class="text-orange fw-bold">Reservations page</a>. Simply fill in your name, contact details, date, number of guests and preferred time slot. You can also call us at <strong>+1 (876) 555-CAFE</strong> to book over the phone.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-2" data-cat="reservations">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> How far in advance should I book?
+                </button>
+              </h2>
+              <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We recommend booking at least <strong>2 hours in advance</strong> for regular reservations. For groups of 10 or more, please give us at least <strong>48 hours' notice</strong>. For private events and catering, we recommend reaching out at least one week ahead.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up" data-cat="reservations">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Can I cancel or modify my reservation?
+                </button>
+              </h2>
+              <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes! Please notify us at least <strong>2 hours before</strong> your reservation time to cancel or make changes. You can call us at +1 (876) 555-CAFE or email hello@tropicaldelightscafe.com. Late cancellations or no-shows during peak times may affect future booking priority.
+                </div>
+              </div>
+            </div>
+
+            <!-- Specials -->
+            <div class="accordion-item faq-item fade-up delay-1" data-cat="specials">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> What is Taco Tuesday?
+                </button>
+              </h2>
+              <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Every Tuesday from <strong>6 PM to 10 PM</strong>, we run our popular Taco Tuesday promotion — order any taco from our menu and get a <strong>FREE drink</strong> included! It's one of our most loved weekly events. No code or voucher needed.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-2" data-cat="specials">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> What is the Thursday Drink Discount?
+                </button>
+              </h2>
+              <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Every Thursday, all juices on our Drink Menu are <strong>50% off</strong>! That includes Mulberry Juice, Raspberry Juice, and Orange Juice — normally J$1,000 each, reduced to just J$500. Available all day while supplies last.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up" data-cat="specials">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq13">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> How long is the Summer Special Menu available?
+                </button>
+              </h2>
+              <div id="faq13" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Our Special Summer Menu featuring Tropical Sunrise, Citrus Delight, Tropical Punch and Mango Tango is a limited-time offer available through the summer season. All four mocktails are priced at J$600 each. Check our <a href="specials.html" class="text-orange fw-bold">Specials page</a> for the latest updates.
+                </div>
+              </div>
+            </div>
+
+            <!-- Dietary -->
+            <div class="accordion-item faq-item fade-up delay-1" data-cat="dietary">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq14">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Do you have vegetarian or vegan options?
+                </button>
+              </h2>
+              <div id="faq14" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes! Many of our menu items are vegetarian-friendly, including our Green Paradise Bowl, Tropical Fruit Parfait, Plantain Crisps, Island Fries and all of our signature mocktails. Please speak with our staff about specific vegan requirements and we'll do our best to accommodate you.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up delay-2" data-cat="dietary">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq15">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Can you accommodate food allergies?
+                </button>
+              </h2>
+              <div id="faq15" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We take allergies very seriously. Please inform your server of any food allergies or intolerances before ordering. Common allergens in our kitchen include nuts, dairy, eggs and gluten. While we take every precaution, please note that cross-contamination may occur.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item fade-up" data-cat="dietary">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq16">
+                  <i class="bi bi-question-circle-fill text-orange me-2"></i> Are your smoothie bowls gluten-free?
+                </button>
+              </h2>
+              <div id="faq16" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Our Green Paradise Bowl (spinach, pineapple and chia seeds) is naturally gluten-free. Our Sunrise Smoothie Bowl contains oats — please ask your server for gluten-free oat substitutions. We're happy to customise dishes where possible.
+                </div>
+              </div>
+            </div>
+
+          </div><!-- end accordion -->
+
+          <!-- Still have questions? -->
+          <div class="text-center mt-5 fade-up">
+            <div class="contact-card" style="background:var(--teal);color:#fff;">
+              <h4 style="font-family:var(--font-heading);color:#fff;margin-bottom:0.5rem;">Still have questions?</h4>
+              <p style="color:rgba(255,255,255,0.8);margin-bottom:1.5rem;">Our team is always happy to help. Drop us a message and we'll get back to you quickly.</p>
+              <a href="contact.html" class="btn-tropical">Contact Us</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <img src="images/Logo_with_transparent_background.png" alt="Logo" class="footer-logo">
+          <p style="font-size:0.9rem;line-height:1.7;color:rgba(255,255,255,0.65);">Tropical Delights Café – bringing the spirit of the Caribbean to your table.</p>
+          <div class="social-links mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a><a href="#"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-2"><h6>Quick Links</h6>
+          <a href="index.html">Home</a><a href="about.html">About Us</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="specials.html">Specials</a>
+        </div>
+        <div class="col-sm-6 col-lg-2"><h6>More</h6>
+          <a href="reservations.html">Reservations</a><a href="contact.html">Contact</a><a href="team.html">Our Team</a><a href="faq.html">FAQ</a>
+        </div>
+        <div class="col-lg-4"><h6>Visit Us</h6>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.65);line-height:1.8;">
+            <i class="bi bi-geo-alt-fill" style="color:var(--orange-light)"></i> 123 Island Way, Kingston, Jamaica<br>
+            <i class="bi bi-clock-fill" style="color:var(--orange-light)"></i> Mon–Sun: 8:00 AM – 10:00 PM
+          </p>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <p class="footer-bottom">© 2025 Tropical Delights Café. CS130 Web Technologies Project.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Category filter
+    $('.faq-category-btn').on('click', function () {
+      $('.faq-category-btn').removeClass('active');
+      $(this).addClass('active');
+      const cat = $(this).data('cat');
+      if (cat === 'all') {
+        $('.faq-item').show(300);
+      } else {
+        $('.faq-item').hide(200);
+        $(`.faq-item[data-cat="${cat}"]`).show(300);
+      }
+    });
+
+    // Live search
+    $('#faqSearch').on('input', function () {
+      const query = $(this).val().toLowerCase().trim();
+      if (!query) {
+        $('.faq-item').show(200);
+        return;
+      }
+      $('.faq-item').each(function () {
+        const text = $(this).text().toLowerCase();
+        $(this).toggle(text.includes(query));
+      });
+    });
+  </script>
+</body>
+</html>

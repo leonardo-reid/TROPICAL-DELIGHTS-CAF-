@@ -1,0 +1,48 @@
+{
+  "beverages": {
+    "cold": [
+      { "name": "Coconut Refresher", "description": "Chilled coconut water with a hint of lime", "price": 800 },
+      { "name": "Pineapple Mango Cooler", "description": "Blended pineapple and mango over ice", "price": 850 },
+      { "name": "Sorrel Punch", "description": "Seasonal Caribbean sorrel blend", "price": 750 }
+    ],
+    "hot": [
+      { "name": "Tropical Coffee Blend", "description": "Rich island-inspired coffee brew", "price": 700 },
+      { "name": "Ginger Island Tea", "description": "Fresh ginger root steeped to perfection", "price": 650 },
+      { "name": "Chocolate Paradise", "description": "Creamy hot chocolate with coconut milk", "price": 750 }
+    ]
+  },
+  "signature_mocktails": [
+    { "name": "Tropical Sunrise", "description": "Pineapple, orange and mango blend served chilled", "price": 600, "image": "images/Tropical_Sunrise.png" },
+    { "name": "Citrus Delight", "description": "Orange, grapefruit and lemon citrus cooler", "price": 600, "image": "images/Citrus_Delight.png" },
+    { "name": "Tropical Punch", "description": "Pineapple, passion fruit, orange and banana", "price": 600, "image": "images/Tropical_Punch.png" },
+    { "name": "Mango Tango", "description": "Mango, pineapple and orange smoothie-style", "price": 600, "image": "images/Mango_Tango.png" },
+    { "name": "Caribbean Sunset", "description": "Pineapple, mango and grenadine", "price": 600, "image": "images/summer_drink_specials.png" },
+    { "name": "Island Mojito Mocktail", "description": "Lime, mint and coconut water", "price": 600, "image": "images/Citrus_Delight.png" }
+  ],
+  "food": {
+    "sides": [
+      { "name": "Plantain Crisps", "description": "Crispy plantain slices with light seasoning", "price": 500, "image": "images/Plantain_Crisps.png" },
+      { "name": "Island Fries", "description": "Spiced fries with Caribbean seasoning", "price": 550, "image": "images/Island_Fries.png" },
+      { "name": "Coconut Slaw", "description": "Fresh cabbage slaw with coconut dressing", "price": 450 },
+      { "name": "Sweet Potato Chips", "description": "Crispy oven-baked sweet potato chips", "price": 500 }
+    ],
+    "desserts": [
+      { "name": "Coconut Rum Cake", "description": "Moist Caribbean-style coconut rum cake", "price": 1200, "image": "images/Coconut_Rum_Cake.png" },
+      { "name": "Mango Cheesecake Slice", "description": "Creamy cheesecake with tropical mango topping", "price": 1000, "image": "images/Mango_Cheesecake_Slice.png" },
+      { "name": "Tropical Fruit Parfait", "description": "Layers of fruit, cream and crunchy topping", "price": 900, "image": "images/Tropical_Fruit_Parfait.png" },
+      { "name": "Pineapple Upside Delight", "description": "Classic pineapple upside-down cake", "price": 950 }
+    ],
+    "bowls": [
+      { "name": "Green Paradise Bowl", "description": "Spinach, pineapple and chia seed bowl", "price": 1100, "image": "images/Green_Paradise_Bowl.png" },
+      { "name": "Sunrise Smoothie Bowl", "description": "Mango, banana and oats", "price": 1050 }
+    ],
+    "pastries": [
+      { "name": "Almond Croissant", "description": "Buttery croissant topped with almond cream", "price": 650, "image": "images/pastries_2.png" },
+      { "name": "Berry Pastry Tart", "description": "Flaky pastry with cream and fresh berries", "price": 700, "image": "images/pastries_3.png" }
+    ]
+  },
+  "specials": [
+    { "day": "Tuesday", "title": "Taco Tuesday", "description": "Free drink with any taco order!", "time": "6PM – 10PM", "image": "images/Taco_Tuesday.png" },
+    { "day": "Thursday", "title": "Drink Discount", "description": "50% off all juices every Thursday", "time": "All Day", "image": "images/Drink_Discount.png" }
+  ]
+}
